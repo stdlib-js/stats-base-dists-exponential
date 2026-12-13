@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-01)
+## Unreleased (2026-12-13)
 
 <section class="issues">
 
@@ -24,6 +24,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`d213b8d`](https://github.com/stdlib-js/stdlib/commit/d213b8d5ab11a1294b622cae091b90278feb1c87) - **docs:** add missing blank line [(#16399)](https://github.com/stdlib-js/stdlib/pull/16399) _(by harsh-thakkar7)_
 -   [`878a16e`](https://github.com/stdlib-js/stdlib/commit/878a16e4e0726ece9f2edb62d45babc90910e040) - **test:** migrate `stats/base/dists/exponential/kurtosis` to ULP-based assertions [(#15952)](https://github.com/stdlib-js/stdlib/pull/15952) _(by Philipp Burckhardt)_
 -   [`6329863`](https://github.com/stdlib-js/stdlib/commit/63298635a23d39cb73caaffb17c102ccd446b894) - **test:** migrate `stats/base/dists/exponential/skewness` to ULP-based assertions [(#15991)](https://github.com/stdlib-js/stdlib/pull/15991) _(by Philipp Burckhardt)_
